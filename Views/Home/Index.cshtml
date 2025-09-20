@@ -1,0 +1,19 @@
+﻿@* @model IEnumerable<PF_Lab4_Recipe_A3_Matiga_Xyrylle-Claire.Data.Recipe>
+ *@
+ 
+ {
+    ViewData["Title"] = "Home Page";
+}
+<body style="background-color: pink;">
+    <div class="text-center">
+        <h1 style="font-size: 30px;">Book Information:</h1>
+        <h3 align="left" style="font-size: 27px;"><b>Title:</b> @Model.Recipe.ID</h3>
+        <h3 align="left" style="font-size: 27px;"><b>Author:</b> @Model.Recipe.Name</h3>
+
+        <br /><br />
+
+        <h1 style="font-size: 30px;">Customer Information:</h1>
+        <h3 align="left" style="font-size: 27px;"><b>Full Name:</b> @Model.Item2.FullName</h3>
+        <h3 align="left" style="font-size: 27px;"><b>Email:</b> @Model.Item2.Email</h3>
+    </div>
+</body>
